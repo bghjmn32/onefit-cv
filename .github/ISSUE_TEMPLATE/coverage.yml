@@ -1,0 +1,32 @@
+name: The interval misses too often
+description: A simulation in which the interval contains the truth less often than it should
+labels: [coverage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The interval is about the average score of the K fold models on new rows. It is not about the model
+        that is refit on all rows, and not about the score on another data set. Please compare with the
+        fold models: `result.splits()` gives their training rows.
+  - type: textarea
+    id: setting
+    attributes:
+      label: Setting
+      description: Learner, number of rows and columns, score, folds, groups, `extra_fits`.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Simulation
+      description: Code that draws the data and computes the truth. `reproduce/interface_coverage.py` is a template.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: Number of simulated data sets, and how often each interval contained the truth.
+    validations:
+      required: true

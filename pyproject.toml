@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvtrace"
+dynamic = ["version"]  # __version__ in src/cvtrace/__init__.py
+description = "Confidence intervals for K-fold cross-validation that account for cross-fold dependence"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Hongyi Luo", email = "hongyi.luo@tum.de" }]
+keywords = [
+    "cross-validation", "confidence intervals", "variance estimation", "model evaluation",
+    "model comparison", "scikit-learn",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "scikit-learn>=1.4"]
+
+[project.scripts]
+cvtrace = "cvtrace.cli:main"
+
+[project.optional-dependencies]
+torch = ["torch>=2.2"]
+huggingface = ["torch>=2.2", "transformers>=4.51", "accelerate"]
+benchmarks = ["pandas>=2.0", "threadpoolctl>=3.0", "matplotlib>=3.7"]
+riboflavin = ["rdata>=0.11"]
+features = ["torch>=2.2", "torchvision>=0.16"]
+test = ["pytest>=7.4"]
+dev = [
+    "pytest>=7.4", "pytest-xdist>=3.5", "ruff==0.17.8", "torch>=2.2", "pandas>=2.0",
+    "threadpoolctl>=3.0", "matplotlib>=3.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = { attr = "cvtrace.__version__" }
+
+[tool.setuptools.package-data]
+cvtrace = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+markers = ["slow: a check that takes from some seconds to two minutes"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[project.urls]
+Repository = "https://github.com/bghjmn32/onefit-cv"

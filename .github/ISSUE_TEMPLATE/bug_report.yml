@@ -1,0 +1,35 @@
+name: Something is wrong
+description: An error message, or an interval that cannot be right
+labels: [bug]
+body:
+  - type: textarea
+    id: code
+    attributes:
+      label: Code that shows it
+      description: As short as possible, with simulated data or a data set of scikit-learn.
+      render: python
+      placeholder: |
+        from sklearn.datasets import load_diabetes
+        from sklearn.linear_model import Ridge
+        from cvtrace import cross_val_ci
+
+        X, y = load_diabetes(return_X_y=True)
+        print(cross_val_ci(Ridge(), X, y))
+    validations:
+      required: true
+  - type: textarea
+    id: seen
+    attributes:
+      label: What you saw and what you expected
+      description: The full printed result or the full error message.
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: |
+        Output of `python -c "import cvtrace, numpy, scipy, sklearn, sys; print(sys.version, cvtrace.__version__, numpy.__version__, scipy.__version__, sklearn.__version__)"`
+      render: text
+    validations:
+      required: true

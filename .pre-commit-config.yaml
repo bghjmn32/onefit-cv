@@ -1,0 +1,10 @@
+# Optional. `pip install pre-commit` and `pre-commit install` run the linter on the files of every
+# commit. It is the `ruff` of the extra "dev", so that its version stands in pyproject.toml only.
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: ruff check
+        entry: ruff check --force-exclude
+        language: system
+        types_or: [python, pyi, jupyter]

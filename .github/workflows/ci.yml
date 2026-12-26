@@ -1,0 +1,86 @@
+name: ci
+
+# Runs on every push. The workflows `extended` and `lean` are started by hand.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:  # a new push stops the run of the one before
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install "ruff==0.17.8"  # the version of the extra "dev" in pyproject.toml
+      - run: ruff check .
+
+  first-use:  # what a new user does: an empty environment, no extras, away from the checkout
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install .
+      - name: the first example of the README
+        working-directory: ${{ runner.temp }}
+        run: |
+          python - <<'PY'
+          import os, re
+          from pathlib import Path
+
+          page = Path(os.environ["GITHUB_WORKSPACE"], "README.md").read_text("utf-8")
+          exec(compile(re.search(r"```python\n(.*?)```", page, re.S)[1], "README.md", "exec"))
+          PY
+
+  oldest-versions:  # the lower bounds in pyproject.toml, without optional packages
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.10"
+          cache: pip
+      - run: pip install -e ".[test]" pytest-xdist "numpy==1.24.*" "scipy==1.10.*" "scikit-learn==1.4.*"
+      - run: python -m pytest -ra -n auto --dist worksteal
+
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        precision: [native]
+        include:
+          - python: "3.12"
+            precision: binary64
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e ".[dev]"
+      - name: pytest
+        env:
+          # 1 replaces long double by double, as on platforms without extended precision.
+          CVTRACE_SIMULATE_BINARY64: ${{ matrix.precision == 'binary64' && '1' || '0' }}
+        run: python -m pytest -ra -n auto --dist worksteal

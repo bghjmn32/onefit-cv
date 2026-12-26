@@ -1,0 +1,3 @@
+modules 1436, constants 36469, theorems 28926, axioms declared here 0
+constants visited, dependencies included: 120657
+axioms reached: [propext, Quot.sound, Classical.choice]

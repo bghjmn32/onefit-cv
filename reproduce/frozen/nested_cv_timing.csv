@@ -1,0 +1,5 @@
+dataset,n,trials,nested_fits,nested_median_sec,eleven_fits_median_sec,wall_clock_ratio,nested_learners_timed,eleven_fits_learners_timed
+flights,700,100,2850,142.672,0.544,248.223,5,5
+flights,1000,100,2850,200.7,0.803,244.61,5,5
+higgs,700,100,2850,98.808,1.046,90.141,3,5
+higgs,1000,100,2850,134.108,1.44,90.098,3,5

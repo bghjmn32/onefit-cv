@@ -1,0 +1,67 @@
+import CVNet.Transformer.Attention
+import CVNet.Transformer.AttentionExample
+import CVNet.Transformer.AttentionCrossEntropy
+import CVNet.Transformer.ArchitectureBars
+/-! # Axioms used by the results on transformers -/
+#print axioms CVNet.attention_interval
+#print axioms CVNet.attention_history_interval
+#print axioms CVNet.attention_interval_beats_chance
+#print axioms CVNet.attGD_step
+#print axioms CVNet.attHist_loss
+#print axioms CVNet.attW_explicit
+#print axioms CVNet.attOut_explicit
+#print axioms CVNet.attention_bars
+#print axioms CVNet.attention_error
+#print axioms CVNet.attention_crossEntropy
+#print axioms CVNet.attention_crossEntropy_beats_chance
+#print axioms CVNet.attCE_s2_ge
+#print axioms CVNet.attention_regression_history
+#print axioms CVNet.attention_regression
+#print axioms CVNet.attention_example
+#print axioms CVNet.attRegGD_step
+#print axioms CVNet.sq_s2_ge
+#print axioms CVNet.sq_bars_noise
+#print axioms CVNet.regX_s2_ge_of_env
+#print axioms CVNet.tok_interval
+#print axioms CVNet.tok_bars
+#print axioms CVNet.tok_error
+#print axioms CVNet.TokNet.spec_gd
+#print axioms CVNet.TokNet.spec_sgd
+#print axioms CVNet.THP.gd_bdd
+#print axioms CVNet.THP.sgd_bdd
+#print axioms CVNet.transformer_interval
+#print axioms CVNet.transformer_vocab_interval
+#print axioms CVNet.transformer_beats_chance
+#print axioms CVNet.transformer_vocab_beats_chance
+#print axioms CVNet.transformer_bars
+#print axioms CVNet.transformer_error
+#print axioms CVNet.transformer_vocab_bars_beats_chance
+#print axioms CVNet.transformer_vocab_bars
+#print axioms CVNet.transformer_vocab_sgd
+#print axioms CVNet.tfGD_step
+#print axioms CVNet.tfGD_loss
+#print axioms CVNet.tfVocab_loss
+#print axioms CVNet.tfVocab_theta
+#print axioms CVNet.tfVocab_step
+#print axioms CVNet.tfVocab_sgd_step
+#print axioms CVNet.tfVocab_s2_ge
+#print axioms CVNet.classNet_s2_ge
+#print axioms CVNet.CVArray.s2_ge_of_beats_chance_class
+#print axioms CVNet.exists_classProb
+#print axioms CVNet.brierC_chance
+#print axioms CVNet.ceLoss_chance
+#print axioms CVNet.bert_mini_finetune
+#print axioms CVNet.qwen3_lora_finetune
+#print axioms CVNet.bert_mini_bars
+#print axioms CVNet.qwen3_lora_bars
+#print axioms CVNet.bert_mini_sgd
+#print axioms CVNet.qwen3_lora_sgd
+#print axioms CVNet.bertPlan_pos
+#print axioms CVNet.qwenLora_q
+#print axioms CVNet.tok_temperate_smax
+#print axioms CVNet.tok_temperate_layerNorm
+#print axioms CVNet.tok_temperate_rmsNorm
+#print axioms CVNet.tok_temperate_gelu
+#print axioms CVNet.tok_temperate_blk
+#print axioms CVNet.tok_temperate_tfOut
+#print axioms CVNet.tok_temperate_wt

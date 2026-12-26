@@ -1,0 +1,14 @@
+# The source archive holds the whole repository, so that its pages, scripts and tests work there as well.
+include CHANGELOG.md CONTRIBUTING.md
+global-include CITATION.cff
+graft benchmarks
+graft docs
+graft examples
+graft lean
+graft reproduce
+graft tests
+graft tutorials
+prune lean/.lake
+prune lean/build
+prune lean/vendor/ProbabilityApproximation
+global-exclude __pycache__ *.py[cod] .DS_Store

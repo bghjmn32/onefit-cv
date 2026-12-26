@@ -1,0 +1,219 @@
+{
+ "paired": [
+  {
+   "setting": "nested least squares, two redundant variables",
+   "source": "interval of the authors' released program on its own replications",
+   "folds": 5,
+   "rows": 1000,
+   "replications": 3000,
+   "methods": {
+    "within-fold Wald": {
+     "covered": 2505,
+     "target_below": 405,
+     "target_above": 90,
+     "mean_length": 0.011570028177332537,
+     "length_variance": 2.0450064223670113e-05
+    },
+    "plug-in quadratic": {
+     "covered": 2859,
+     "target_below": 70,
+     "target_above": 71,
+     "mean_length": 0.01790052722831831,
+     "length_variance": 1.3368121982909095e-06
+    },
+    "OneFit": {
+     "covered": 2943,
+     "target_below": 10,
+     "target_above": 47,
+     "mean_length": 0.017822701205685153,
+     "length_variance": 2.2229113891587313e-05
+    }
+   },
+   "onefit_against_plugin": {
+    "plugin": "plug-in quadratic",
+    "only_onefit_covers": 84,
+    "only_plugin_covers": 0,
+    "length_covariance": 1.0690106857277008e-06
+   }
+  },
+  {
+   "setting": "ridge against reduced least squares, correlation 0.6",
+   "source": "interval of the authors' released program on its own replications",
+   "folds": 5,
+   "rows": 1000,
+   "replications": 3000,
+   "methods": {
+    "within-fold Wald": {
+     "covered": 2755,
+     "target_below": 168,
+     "target_above": 77,
+     "mean_length": 0.011734210180556223,
+     "length_variance": 1.3385224633094679e-05
+    },
+    "plug-in mixed": {
+     "covered": 2878,
+     "target_below": 58,
+     "target_above": 64,
+     "mean_length": 0.01623423608254078,
+     "length_variance": 4.621419299677726e-07
+    },
+    "OneFit": {
+     "covered": 2921,
+     "target_below": 34,
+     "target_above": 45,
+     "mean_length": 0.014994127614994038,
+     "length_variance": 1.627038232492008e-05
+    }
+   },
+   "onefit_against_plugin": {
+    "plugin": "plug-in mixed",
+    "only_onefit_covers": 62,
+    "only_plugin_covers": 19,
+    "length_covariance": 3.386816380280869e-07
+   }
+  },
+  {
+   "setting": "Lasso with penalties sqrt(m) and sqrt(m) + 1, independent design",
+   "source": "paired re-implementation of all three intervals, not a run of the released program",
+   "folds": 10,
+   "rows": 10000,
+   "replications": 5000,
+   "methods": {
+    "within-fold Wald": {
+     "covered": 4243,
+     "target_below": 414,
+     "target_above": 343,
+     "mean_length": 0.00026935713095833106,
+     "length_variance": 3.1531645072880156e-11
+    },
+    "plug-in path": {
+     "covered": 4760,
+     "target_below": 116,
+     "target_above": 124,
+     "mean_length": 0.0003619929491779033,
+     "length_variance": 3.4767499106831976e-11
+    },
+    "OneFit": {
+     "covered": 4816,
+     "target_below": 12,
+     "target_above": 172,
+     "mean_length": 0.00042864424840689466,
+     "length_variance": 6.586759004039211e-09
+    }
+   },
+   "onefit_against_plugin": {
+    "plugin": "plug-in path",
+    "only_onefit_covers": 122,
+    "only_plugin_covers": 66,
+    "length_covariance": 1.492472164675536e-11
+   }
+  }
+ ],
+ "transition": {
+  "setting": "nested least squares, both added coefficients equal to h / sqrt(2 N)",
+  "source": "extension of the published design",
+  "folds": 5,
+  "rows": 5000,
+  "replications": 10000,
+  "rows_by_h": [
+   {
+    "h": 0.0,
+    "within-fold Wald": {
+     "covered": 8336,
+     "target_below": 1378,
+     "target_above": 286,
+     "mean_length": 0.0023037221909384085,
+     "length_variance": 7.865841538635773e-07
+    },
+    "OneFit": {
+     "covered": 9835,
+     "target_below": 19,
+     "target_above": 146,
+     "mean_length": 0.0035589133729014124,
+     "length_variance": 8.021622822030651e-07
+    }
+   },
+   {
+    "h": 2.0,
+    "within-fold Wald": {
+     "covered": 8725,
+     "target_below": 1059,
+     "target_above": 216,
+     "mean_length": 0.003772114499310331,
+     "length_variance": 1.8201850121620164e-06
+    },
+    "OneFit": {
+     "covered": 9770,
+     "target_below": 102,
+     "target_above": 128,
+     "mean_length": 0.004772215536456625,
+     "length_variance": 1.6099180144221252e-06
+    }
+   },
+   {
+    "h": 4.5,
+    "within-fold Wald": {
+     "covered": 9263,
+     "target_below": 537,
+     "target_above": 200,
+     "mean_length": 0.0073495653755517336,
+     "length_variance": 2.3730781629439284e-06
+    },
+    "OneFit": {
+     "covered": 9605,
+     "target_below": 263,
+     "target_above": 132,
+     "mean_length": 0.00813113092688007,
+     "length_variance": 2.396346645111603e-06
+    }
+   },
+   {
+    "h": 8.0,
+    "within-fold Wald": {
+     "covered": 9416,
+     "target_below": 377,
+     "target_above": 207,
+     "mean_length": 0.012747117532893313,
+     "length_variance": 2.497044753786625e-06
+    },
+    "OneFit": {
+     "covered": 9567,
+     "target_below": 276,
+     "target_above": 157,
+     "mean_length": 0.01359395443062898,
+     "length_variance": 2.6638466263713945e-06
+    }
+   },
+   {
+    "h": 50.0,
+    "within-fold Wald": {
+     "covered": 9468,
+     "target_below": 286,
+     "target_above": 246,
+     "mean_length": 0.08769540996020336,
+     "length_variance": 7.829929998539168e-06
+    },
+    "OneFit": {
+     "covered": 9572,
+     "target_below": 238,
+     "target_above": 190,
+     "mean_length": 0.09182930404764386,
+     "length_variance": 8.57031857788781e-06
+    }
+   }
+  ]
+ },
+ "published": {
+  "reference": "arXiv:2612.26897v1, Table S4 and its ancillary file of numerical results",
+  "setting": "Lasso, independent design",
+  "folds": 10,
+  "rows": 1000,
+  "replications": 2000,
+  "covered": {
+   "Oracle path": 1904,
+   "Path-variance Wald": 1905,
+   "Plug-in path": 1899,
+   "Within-fold Wald": 1705
+  }
+ }
+}

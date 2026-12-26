@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper."
+type: software
+title: "One More Fit Can Eliminate Variance Overestimation in Cross-Validated Model Comparison"
+license: MIT
+authors:
+  - family-names: Luo
+    given-names: Hongyi
+  - family-names: Cheng
+    given-names: Qing
+  - family-names: Cremers
+    given-names: Daniel
+  - family-names: Meng
+    given-names: Liqiu
+preferred-citation:
+  type: article
+  title: "One More Fit Can Eliminate Variance Overestimation in Cross-Validated Model Comparison"
+  year: 2026
+  authors:
+    - family-names: Luo
+      given-names: Hongyi
+    - family-names: Cheng
+      given-names: Qing
+    - family-names: Cremers
+      given-names: Daniel
+    - family-names: Meng
+      given-names: Liqiu
+keywords:
+  - cross-validation
+  - model comparison
+  - variance estimation
+  - confidence intervals

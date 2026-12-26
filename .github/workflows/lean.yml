@@ -1,0 +1,36 @@
+name: lean
+
+# Started by hand: "Run workflow" on the page of this workflow, or `gh workflow run lean.yml`.
+# It downloads the compiled Mathlib and compiles all modules of lean/.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      LEAN_NUM_THREADS: "2"  # see lean/BUILD.md for the memory of one job
+    steps:
+      # The build takes about 24 GB of disk (lean/BUILD.md) and GitHub guarantees 14 GB. This removes
+      # programs that GitHub installs on its machines and that are not used here.
+      - name: make room on the disk
+        if: runner.environment == 'github-hosted'
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup
+          df -h /
+      - uses: actions/checkout@v7
+      - name: the file of another project, at a fixed commit and with its SHA-256
+        run: bash lean/scripts/fetch_vendor_deps.sh
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          auto-config: "false"
+          build: "true"
+          use-github-cache: "false"  # the compiled library does not fit into the 10 GB of the cache
+      - name: axioms of the main theorems and of the whole library
+        run: lake env bash scripts/check.sh 2 "1 2"
+        working-directory: lean

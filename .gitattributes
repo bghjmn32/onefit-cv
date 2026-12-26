@@ -1,0 +1,2 @@
+# The same line ends on every system: tools and tests read the files as they are.
+* text=auto eol=lf

@@ -1,0 +1,207 @@
+setting,panel,dataset,tag,family,learner,details,loss,n,folds,repetitions,one_pair_hits,one_pair_width,one_pair_score,all_pairs_hits,all_pairs_width,all_pairs_score
+1,tabular,higgs,higgs,higgs,ridge,,squared,100,5,1000,9403,1.01847,1.20089,941,1.02608,1.18984
+2,tabular,higgs,higgs,higgs,ridge_tuned,,squared,100,5,1000,9443,1.01339,1.17717,946,1.02211,1.16453
+3,tabular,higgs,higgs,higgs,elastic_net,,squared,100,5,1000,9464,1.00920,1.19208,951,1.02222,1.18231
+4,tabular,higgs,higgs,higgs,logistic,,brier,100,5,1000,9426,1.00789,1.19640,941,1.01141,1.18998
+5,tabular,higgs,higgs,higgs,one_step_network,,brier,100,5,1000,9444,1.01184,1.21729,944,1.01199,1.21691
+6,tabular,higgs,higgs,higgs,ridge,,squared,250,5,1000,9536,1.01709,1.19053,952,1.01839,1.18741
+7,tabular,higgs,higgs,higgs,ridge_tuned,,squared,250,5,1000,9524,0.99476,1.15821,954,1.00007,1.15291
+8,tabular,higgs,higgs,higgs,elastic_net,,squared,250,5,1000,9482,0.98565,1.16011,952,0.99400,1.14803
+9,tabular,higgs,higgs,higgs,logistic,,brier,250,5,1000,9531,1.00552,1.19420,954,1.00615,1.19207
+10,tabular,higgs,higgs,higgs,one_step_network,,brier,250,5,1000,9442,0.99973,1.21053,944,0.99975,1.21042
+11,tabular,superconductivity,superconductivity,superconductivity,ridge,,squared,150,5,1000,9463,1.04926,1.22557,947,1.05030,1.22352
+12,tabular,superconductivity,superconductivity,superconductivity,ridge_tuned,,squared,150,5,1000,9392,1.04519,1.26428,943,1.05005,1.25366
+13,tabular,superconductivity,superconductivity,superconductivity,elastic_net,,squared,150,5,1000,9443,1.04064,1.24751,945,1.04079,1.24659
+14,tabular,superconductivity,superconductivity,superconductivity,lasso,,squared,150,5,1000,9486,1.04524,1.21570,952,1.04917,1.21467
+15,tabular,superconductivity,superconductivity,superconductivity,ridge,,squared,300,5,1000,9618,1.02685,1.15267,961,1.02695,1.15247
+16,tabular,superconductivity,superconductivity,superconductivity,ridge_tuned,,squared,300,5,1000,9547,1.01885,1.16960,957,1.02155,1.16566
+17,tabular,superconductivity,superconductivity,superconductivity,elastic_net,,squared,300,5,1000,9625,1.02261,1.16324,962,1.02263,1.16323
+18,tabular,superconductivity,superconductivity,superconductivity,lasso,,squared,300,5,1000,9611,1.02691,1.13383,962,1.02770,1.13411
+19,tabular,taiwan_credit,taiwan_credit,taiwan_credit,logistic,,brier,250,5,1000,9463,1.01158,1.23696,947,1.01207,1.23494
+20,tabular,taiwan_credit,taiwan_credit,taiwan_credit,logistic,,brier,500,5,1000,9337,1.00194,1.27484,934,1.00208,1.27394
+21,tabular,communities_crime,communities_crime,communities_crime,ridge,,squared,60,5,1000,9404,1.08552,1.22360,950,1.09993,1.20326
+22,tabular,communities_crime,communities_crime,communities_crime,ridge_tuned,,squared,60,5,1000,9383,1.08884,1.24920,946,1.10470,1.22819
+23,tabular,communities_crime,communities_crime,communities_crime,elastic_net,,squared,60,5,1000,9475,1.16518,1.32916,956,1.18893,1.32422
+24,tabular,communities_crime,communities_crime,communities_crime,lasso,,squared,60,5,1000,9086,0.88764,1.16865,908,0.88816,1.16466
+25,tabular,communities_crime,communities_crime,communities_crime,ridge,,squared,100,5,1000,9329,1.09703,1.27888,935,1.10150,1.26709
+26,tabular,communities_crime,communities_crime,communities_crime,ridge_tuned,,squared,100,5,1000,9341,1.09562,1.27494,936,1.10017,1.26094
+27,tabular,communities_crime,communities_crime,communities_crime,elastic_net,,squared,100,5,1000,9473,1.10424,1.27700,953,1.11142,1.26779
+28,tabular,communities_crime,communities_crime,communities_crime,lasso,,squared,100,5,1000,9090,0.99478,1.29779,909,0.99536,1.29515
+29,tabular,communities_crime,communities_crime,communities_crime,ridge,,squared,200,5,1000,9329,1.00844,1.26296,931,1.00909,1.25864
+30,tabular,communities_crime,communities_crime,communities_crime,ridge_tuned,,squared,200,5,1000,9330,1.00898,1.25974,931,1.00968,1.25521
+31,tabular,communities_crime,communities_crime,communities_crime,elastic_net,,squared,200,5,1000,9434,0.99752,1.21235,944,0.99815,1.21160
+32,tabular,communities_crime,communities_crime,communities_crime,lasso,,squared,200,5,1000,9309,0.97371,1.23843,930,0.97397,1.23707
+33,tabular,crop_mapping,crop_mapping,crop_mapping,ridge,,squared,100,5,1000,9683,1.08365,1.20924,970,1.08729,1.20254
+34,tabular,crop_mapping,crop_mapping,crop_mapping,ridge_tuned,,squared,100,5,1000,9687,1.08326,1.20998,970,1.08690,1.20333
+35,tabular,crop_mapping,crop_mapping,crop_mapping,elastic_net,,squared,100,5,1000,9664,1.08716,1.21536,968,1.09039,1.21501
+36,tabular,crop_mapping,crop_mapping,crop_mapping,logistic,,brier,100,5,1000,9762,1.07886,1.24430,977,1.07963,1.24283
+37,tabular,crop_mapping,crop_mapping,crop_mapping,one_step_network,,brier,100,5,1000,9370,1.01273,1.18923,937,1.01273,1.18923
+38,tabular,crop_mapping,crop_mapping,crop_mapping,ridge,,squared,200,5,1000,9654,1.05175,1.16376,966,1.05277,1.16038
+39,tabular,crop_mapping,crop_mapping,crop_mapping,ridge_tuned,,squared,200,5,1000,9654,1.05234,1.16419,966,1.05337,1.16078
+40,tabular,crop_mapping,crop_mapping,crop_mapping,elastic_net,,squared,200,5,1000,9625,1.04391,1.18510,962,1.04445,1.18486
+41,tabular,crop_mapping,crop_mapping,crop_mapping,logistic,,brier,200,5,1000,9678,1.04178,1.15453,968,1.04202,1.15325
+42,tabular,crop_mapping,crop_mapping,crop_mapping,one_step_network,,brier,200,5,1000,9460,0.97227,1.11712,946,0.97227,1.11712
+43,tabular,higgs_quadratic,higgs_quadratic,higgs,ridge,,squared,250,5,1000,9517,1.03451,1.21259,954,1.03650,1.20732
+44,tabular,higgs_quadratic,higgs_quadratic,higgs,ridge_tuned,,squared,250,5,1000,9517,1.03451,1.21259,954,1.03650,1.20732
+45,tabular,higgs_quadratic,higgs_quadratic,higgs,elastic_net,,squared,250,5,1000,9493,1.02449,1.19440,951,1.02677,1.18802
+46,tabular,higgs_quadratic,higgs_quadratic,higgs,logistic,,brier,250,5,1000,9531,1.01247,1.16756,956,1.01303,1.16464
+47,tabular,higgs_quadratic,higgs_quadratic,higgs,one_step_network,,brier,250,5,1000,9630,1.06004,1.19432,965,1.06050,1.19353
+48,tabular,blog_feedback,blog_feedback,blog_feedback,ridge,,squared,250,5,1000,9561,1.07341,1.22459,957,1.07531,1.21891
+49,tabular,blog_feedback,blog_feedback,blog_feedback,ridge_tuned,,squared,250,5,1000,9557,1.07618,1.22799,957,1.07820,1.22199
+50,tabular,blog_feedback,blog_feedback,blog_feedback,ridge,,squared,500,5,1000,9479,1.05103,1.24947,949,1.05137,1.24752
+51,tabular,blog_feedback,blog_feedback,blog_feedback,ridge_tuned,,squared,500,5,1000,9472,1.05152,1.25314,948,1.05189,1.25122
+52,tabular,taiwan_credit_rare,taiwan_credit_rare,taiwan_credit,logistic,,brier,250,5,1000,9624,1.04273,1.19139,964,1.04331,1.18917
+53,tabular,taiwan_credit_rare,taiwan_credit_rare,taiwan_credit,logistic,,brier,500,5,1000,9580,1.01416,1.23018,958,1.01436,1.22996
+54,tabular,bank_marketing,bank_marketing,bank_marketing,logistic,,brier,200,5,1000,9608,1.02474,1.18912,961,1.02516,1.18690
+55,tabular,bank_marketing,bank_marketing,bank_marketing,logistic,,brier,400,5,1000,9545,1.00062,1.14619,955,1.00070,1.14579
+56,tabular,adult,adult,adult,logistic,,brier,200,5,1000,9485,1.00999,1.23382,947,1.01077,1.23036
+57,tabular,adult,adult,adult,logistic,,brier,400,5,1000,9509,0.99505,1.15707,951,0.99534,1.15614
+58,tabular,gisette,gisette,gisette,ridge,,squared,200,5,1000,9569,1.02299,1.19921,959,1.02403,1.19605
+59,tabular,gisette,gisette,gisette,logistic,,brier,200,5,1000,9563,1.04011,1.18702,958,1.04169,1.18321
+60,tabular,gisette,gisette,gisette,elastic_net,,squared,200,5,1000,9510,1.04578,1.24489,955,1.08776,1.26646
+61,tabular,gisette,gisette,gisette,ridge,,squared,500,5,1000,9436,1.00275,1.21558,946,1.00323,1.21402
+62,tabular,gisette,gisette,gisette,logistic,,brier,500,5,1000,9465,0.98400,1.19674,947,0.98447,1.19529
+63,tabular,gisette,gisette,gisette,elastic_net,,squared,500,5,1000,9375,0.95997,1.22656,938,0.96260,1.22763
+64,tabular,flight_delays,flight_delays,flight_delays,ridge,,squared,250,5,1000,9577,1.00476,1.15735,958,1.00500,1.15604
+65,tabular,flight_delays,flight_delays,flight_delays,logistic,,brier,250,5,1000,9587,1.00370,1.15490,958,1.00396,1.15391
+66,tabular,flight_delays,flight_delays,flight_delays,logistic,,zero_one,250,5,1000,9472,0.99197,1.19412,954,0.99689,1.17011
+67,tabular,flight_delays,flight_delays,flight_delays,ridge,,squared,700,5,1000,9497,0.99590,1.21891,949,0.99592,1.21869
+68,tabular,flight_delays,flight_delays,flight_delays,logistic,,brier,700,5,1000,9515,0.99297,1.21367,952,0.99300,1.21349
+69,tabular,flight_delays,flight_delays,flight_delays,logistic,,zero_one,700,5,1000,9466,0.98334,1.21806,947,0.98426,1.21342
+70,tabular,cifar100_vit,cifar100_vit,cifar100_vit,ridge,,squared,250,5,1000,9511,1.02922,1.25702,953,1.03062,1.25234
+71,tabular,cifar100_vit,cifar100_vit,cifar100_vit,ridge,,squared,500,5,1000,9486,1.00831,1.18411,949,1.00881,1.18258
+72,tabular,cifar100_vit_ten_classes,cifar100_vit_ten_classes,cifar100_vit,ridge,,squared,250,5,1000,9520,1.01894,1.24763,952,1.02004,1.24471
+73,tabular,cifar100_vit_ten_classes,cifar100_vit_ten_classes,cifar100_vit,ridge,,squared,500,5,1000,9521,1.01350,1.21820,950,1.01376,1.21682
+74,tabular,crop_mapping_flipped,crop_mapping,crop_mapping,logistic,,brier,50,5,1000,9284,1.18616,1.39959,930,1.18842,1.38735
+75,tabular,crop_mapping_flipped,crop_mapping,crop_mapping,elastic_net,,squared,50,5,1000,9210,1.15195,1.48328,923,1.16211,1.46643
+76,tabular,crop_mapping_flipped,crop_mapping,crop_mapping,logistic,,brier,100,5,1000,9692,1.09888,1.22217,970,1.09964,1.21900
+77,tabular,crop_mapping_flipped,crop_mapping,crop_mapping,elastic_net,,squared,100,5,1000,9717,1.13787,1.24981,974,1.14333,1.24621
+78,tabular,newsgroups_embedding,newsgroups_embedding,newsgroups_embedding,ridge,,squared,250,5,1000,9470,1.01160,1.23044,946,1.01270,1.22658
+79,tabular,newsgroups_embedding,newsgroups_embedding,newsgroups_embedding,logistic,,brier,250,5,1000,9468,1.01087,1.18645,947,1.01145,1.18216
+80,tabular,newsgroups_embedding,newsgroups_embedding,newsgroups_embedding,elastic_net,,squared,250,5,1000,9581,1.02108,1.18383,959,1.02135,1.18263
+81,tabular,newsgroups_embedding,newsgroups_embedding,newsgroups_embedding,ridge,,squared,500,5,1000,9359,1.00594,1.25888,934,1.00623,1.25737
+82,tabular,newsgroups_embedding,newsgroups_embedding,newsgroups_embedding,logistic,,brier,500,5,1000,9387,1.00003,1.25794,940,1.00016,1.25723
+83,tabular,newsgroups_embedding,newsgroups_embedding,newsgroups_embedding,elastic_net,,squared,500,5,1000,9469,0.98372,1.20382,946,0.98377,1.20339
+84,tabular,spambase,spambase,spambase,ridge,,squared,150,5,1000,9334,1.17150,1.27313,940,1.18495,1.26443
+85,tabular,spambase,spambase,spambase,logistic,,brier,150,5,1000,9448,1.00925,1.22546,949,1.01315,1.22088
+86,tabular,spambase,spambase,spambase,ridge,,squared,300,5,1000,9187,1.06248,1.26481,925,1.07488,1.25677
+87,tabular,spambase,spambase,spambase,logistic,,brier,300,5,1000,9522,0.98899,1.20916,951,0.98998,1.20742
+88,tabular,magic_quadratic,magic_quadratic,magic,ridge,,squared,150,5,1000,8846,1.16781,1.60540,899,1.24834,1.60132
+89,tabular,magic_quadratic,magic_quadratic,magic,logistic,,brier,150,5,1000,9484,1.00036,1.17203,950,1.00149,1.16560
+90,tabular,magic_quadratic,magic_quadratic,magic,ridge,,squared,300,5,1000,9220,1.02777,1.37539,932,1.08519,1.37124
+91,tabular,magic_quadratic,magic_quadratic,magic,logistic,,brier,300,5,1000,9454,1.00558,1.21896,946,1.00581,1.21763
+92,tabular,magic,magic,magic,ridge,,squared,150,5,1000,9500,1.02282,1.17918,948,1.02337,1.17744
+93,tabular,magic,magic,magic,logistic,,brier,150,5,1000,9455,1.01102,1.18432,946,1.01117,1.18326
+94,tabular,magic,magic,magic,ridge,,squared,300,5,1000,9440,1.01812,1.19680,945,1.01819,1.19592
+95,tabular,magic,magic,magic,logistic,,brier,300,5,1000,9457,1.00846,1.17054,945,1.00848,1.17033
+96,tabular,colon,colon,colon,ridge,,squared,60,5,1000,9399,0.95795,1.30146,944,0.96596,1.28385
+97,table_network,taiwan_credit,taiwan_credit,taiwan_credit,network_32,tanh,brier,1600,5,120,1115,0.99110,1.33316,112,0.98962,1.33113
+98,table_network,taiwan_credit,taiwan_credit,taiwan_credit,network_32,tanh,brier,400,5,120,1154,1.08766,1.29822,116,1.08845,1.29612
+99,table_network,taiwan_credit,taiwan_credit,taiwan_credit,network_32x32,tanh,brier,1600,5,120,1094,1.01815,1.33705,109,1.01573,1.33226
+100,table_network,taiwan_credit,taiwan_credit,taiwan_credit,network_32x32,tanh,brier,400,5,120,1163,1.05114,1.11775,116,1.05003,1.10872
+101,table_network,taiwan_credit,taiwan_credit,taiwan_credit,network_32x32,tanh,zero_one,400,5,120,1142,1.01545,1.16732,114,1.02476,1.15078
+102,table_network,communities_crime,communities_crime,communities_crime,network_32,tanh,squared,200,5,120,1062,0.81867,1.81445,106,0.82140,1.79318
+103,table_network,communities_crime,communities_crime,communities_crime,network_32,tanh,squared,400,5,120,1105,0.93793,1.59808,112,0.93474,1.59825
+104,table_network,communities_crime,communities_crime,communities_crime,network_32,tanh,squared,800,5,120,1044,0.87956,2.15160,105,0.87867,2.14966
+105,table_network,communities_crime,communities_crime,communities_crime,network_32x32,tanh,squared,200,5,120,1124,1.00265,1.48910,113,1.00059,1.48895
+106,table_network,communities_crime,communities_crime,communities_crime,network_32x32,tanh,squared,400,5,120,1095,0.99769,1.39497,109,0.99535,1.39028
+107,table_network,communities_crime,communities_crime,communities_crime,network_32x32,tanh,squared,800,5,120,1104,1.31551,1.81628,111,1.31457,1.81535
+108,table_network,crop_mapping,crop_mapping,crop_mapping,network_32,tanh,brier,1600,5,120,1071,0.94030,1.40710,107,0.94026,1.40713
+109,table_network,crop_mapping,crop_mapping,crop_mapping,network_32,tanh,brier,200,5,120,1139,1.04424,1.17769,114,1.04188,1.16861
+110,table_network,crop_mapping,crop_mapping,crop_mapping,network_32,tanh,brier,400,5,120,1151,1.14010,1.28762,115,1.13946,1.28751
+111,table_network,crop_mapping,crop_mapping,crop_mapping,network_64,tanh,brier,400,5,120,1111,0.95385,1.26704,111,0.95440,1.25883
+112,table_network,crop_mapping,crop_mapping,crop_mapping,network_32x32,tanh,brier,1600,5,120,1130,0.98427,1.25795,113,0.98423,1.25793
+113,table_network,crop_mapping,crop_mapping,crop_mapping,network_32x32,tanh,brier,200,5,120,1107,1.04965,1.33968,110,1.05553,1.31112
+114,table_network,crop_mapping,crop_mapping,crop_mapping,network_32x32,tanh,brier,400,5,120,1130,0.96117,1.29376,113,0.96103,1.29385
+115,table_network,crop_mapping,crop_mapping,crop_mapping,network_32x32,tanh,zero_one,400,5,120,1150,1.01583,1.30094,115,1.01580,1.30159
+116,table_network,crop_mapping,crop_mapping,crop_mapping,network_64x64,tanh,brier,400,5,120,1122,0.98393,1.29141,112,0.98276,1.29071
+117,table_network,spambase,spambase,spambase,network_32,tanh,brier,1600,5,120,1081,1.08703,1.59314,108,1.09086,1.58971
+118,table_network,spambase,spambase,spambase,network_32,tanh,brier,200,5,120,1121,0.99068,1.30839,114,1.02014,1.27284
+119,table_network,spambase,spambase,spambase,network_32,tanh,brier,400,5,120,1106,0.96544,1.34241,112,0.97915,1.30462
+120,table_network,spambase,spambase,spambase,network_32,tanh,zero_one,400,5,120,1093,0.94529,1.38744,110,0.95864,1.36996
+121,table_network,spambase,spambase,spambase,network_64,tanh,brier,400,5,120,1116,1.01954,1.43519,111,1.02082,1.34927
+122,table_network,spambase,spambase,spambase,network_32x32,tanh,brier,1600,5,120,1064,0.90844,1.58149,108,0.91111,1.55303
+123,table_network,spambase,spambase,spambase,network_32x32,tanh,brier,200,5,120,1075,0.94654,1.51492,107,0.97188,1.46593
+124,table_network,spambase,spambase,spambase,network_32x32,tanh,brier,400,5,120,1066,0.94565,1.42154,109,0.94888,1.36609
+125,table_network,spambase,spambase,spambase,network_32x32,tanh,zero_one,400,5,120,1105,0.99971,1.34492,110,1.00266,1.32099
+126,table_network,spambase,spambase,spambase,network_64x64,tanh,brier,400,5,120,1103,1.09093,1.44186,113,1.11813,1.39179
+127,table_network,fashion_mnist,fashion_mnist,fashion_mnist,network_32,tanh,brier,400,5,120,1150,0.97949,1.30164,115,0.98638,1.31015
+128,table_network,fashion_mnist,fashion_mnist,fashion_mnist,network_32x32,tanh,brier,1600,5,120,1100,0.93287,1.45499,110,0.93169,1.45556
+129,table_network,fashion_mnist,fashion_mnist,fashion_mnist,network_32x32,tanh,brier,400,5,120,1117,0.99300,1.34972,112,0.99742,1.33618
+130,table_network,fashion_mnist,fashion_mnist,fashion_mnist,network_32x32,tanh,zero_one,400,5,120,1098,0.94337,1.38467,110,0.94317,1.37962
+131,table_network,mnist,mnist,mnist,network_32x32,tanh,brier,400,5,120,1075,0.89313,1.59947,107,0.90703,1.59855
+132,simulated_network,autoregressive,autoregressive,autoregressive,network_16,tanh; gradient descent step 1; 30 steps,brier,200,5,2000,18843,1.04141,1.29291,1898,1.03268,1.24397
+133,simulated_network,autoregressive,autoregressive,autoregressive,network_16,tanh; gradient descent step 1; 30 steps,brier,800,5,1000,9540,1.07914,1.26066,957,1.05690,1.22438
+134,simulated_network,autoregressive,autoregressive,autoregressive,network_16x16,tanh; gradient descent step 1; 60 steps,brier,200,5,2000,18998,1.09764,1.32600,1920,1.09133,1.27814
+135,simulated_network,autoregressive,autoregressive,autoregressive,network_16x16,tanh; gradient descent step 1; 60 steps,brier,800,5,1000,9511,1.07170,1.28759,951,1.03676,1.22491
+136,simulated_network,elliptical,elliptical,elliptical,network_16,tanh; gradient descent step 1; 30 steps,brier,200,5,2000,18845,1.02299,1.26679,1896,1.02135,1.22385
+137,simulated_network,elliptical,elliptical,elliptical,network_16,tanh; gradient descent step 1; 30 steps,brier,800,5,1000,9390,1.00801,1.24457,944,0.99322,1.20586
+138,simulated_network,elliptical,elliptical,elliptical,network_16x16,tanh; gradient descent step 1; 60 steps,brier,200,5,2000,18870,1.05566,1.29496,1905,1.04317,1.26347
+139,simulated_network,elliptical,elliptical,elliptical,network_16x16,tanh; gradient descent step 1; 60 steps,brier,800,5,1000,9508,1.07057,1.25765,953,1.03078,1.22763
+140,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps,brier,200,5,2000,18788,1.01072,1.25363,1889,1.01324,1.20751
+141,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps,brier,800,5,1000,9508,1.03474,1.22422,951,1.02085,1.18332
+142,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; gradient descent step 1; 60 steps,brier,200,5,2000,18824,1.03810,1.25498,1889,1.03240,1.19081
+143,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; gradient descent step 1; 60 steps,brier,800,5,1000,9471,1.05142,1.27580,945,1.01869,1.23813
+144,simulated_network,one_hot,one_hot,one_hot,network_16,tanh; gradient descent step 1; 30 steps,brier,200,5,2000,18790,1.01463,1.29060,1893,1.01353,1.25369
+145,simulated_network,one_hot,one_hot,one_hot,network_16,tanh; gradient descent step 1; 30 steps,brier,800,5,1000,9446,1.02662,1.22538,950,1.00971,1.18155
+146,simulated_network,one_hot,one_hot,one_hot,network_16x16,tanh; gradient descent step 1; 60 steps,brier,200,5,2000,18778,1.03852,1.29625,1882,1.02868,1.24651
+147,simulated_network,one_hot,one_hot,one_hot,network_16x16,tanh; gradient descent step 1; 60 steps,brier,800,5,1000,9504,1.06699,1.26348,945,1.02480,1.23200
+148,simulated_network,spiked,spiked,spiked,network_16,tanh; gradient descent step 0.3; 30 steps,brier,200,5,2000,18849,0.98795,1.23127,1890,0.98043,1.21103
+149,simulated_network,spiked,spiked,spiked,network_16,tanh; gradient descent step 0.3; 30 steps,brier,800,5,1000,9520,1.01617,1.19512,952,1.01115,1.18642
+150,simulated_network,spiked,spiked,spiked,network_16x16,tanh; gradient descent step 0.3; 60 steps,brier,200,5,2000,18939,1.04804,1.27382,1897,1.03099,1.23585
+151,simulated_network,spiked,spiked,spiked,network_16x16,tanh; gradient descent step 0.3; 60 steps,brier,800,5,1000,9524,1.04686,1.21670,956,1.03074,1.18804
+152,simulated_network,student_t6,student_t6,student_t6,network_16,tanh; gradient descent step 1; 30 steps,brier,200,5,2000,18913,1.04153,1.30169,1905,1.04438,1.25904
+153,simulated_network,student_t6,student_t6,student_t6,network_16,tanh; gradient descent step 1; 30 steps,brier,800,5,1000,9486,1.02063,1.25844,954,1.00763,1.21863
+154,simulated_network,student_t6,student_t6,student_t6,network_16x16,tanh; gradient descent step 1; 60 steps,brier,200,5,2000,18873,1.06009,1.29638,1904,1.05644,1.25470
+155,simulated_network,student_t6,student_t6,student_t6,network_16x16,tanh; gradient descent step 1; 60 steps,brier,800,5,1000,9461,1.07437,1.29346,952,1.03626,1.24242
+156,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; Adam step 0.01; epsilon 0.01; 60 steps,brier,200,5,1000,9380,1.00434,1.24908,951,1.00777,1.20947
+157,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; Adam step 0.01; epsilon 0.001; 60 steps,brier,200,5,1000,9463,1.04365,1.25109,956,1.03897,1.21173
+158,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; Adam step 0.01; 60 steps,brier,200,5,1000,9574,1.13313,1.27099,957,1.12369,1.25839
+159,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; Adam step 0.01; 60 steps,brier,200,5,1000,9554,1.09657,1.27601,963,1.11489,1.26736
+160,simulated_network,isotropic_three_classes,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps,brier,200,5,1000,9458,1.03681,1.26457,950,1.00744,1.22011
+161,simulated_network,isotropic_three_classes,isotropic,isotropic,network_16x16,tanh; gradient descent step 1; 60 steps,brier,200,5,1000,9511,1.08002,1.30509,946,1.02961,1.27759
+162,simulated_network,isotropic_three_classes,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps,log,200,5,1000,9386,1.00582,1.29084,945,1.01397,1.26511
+163,simulated_network,isotropic_three_classes,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps,one_minus_p,200,5,1000,9464,1.03623,1.26793,953,1.01304,1.23174
+164,simulated_network,isotropic,isotropic,isotropic,network_16,gelu; gradient descent step 1; 30 steps,brier,200,5,1000,9428,1.00351,1.24874,949,0.99816,1.19747
+165,simulated_network,isotropic,isotropic,isotropic,network_16x16,gelu; gradient descent step 1; 60 steps,brier,200,5,1000,9374,1.02113,1.28732,943,1.00818,1.22888
+166,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps,log,200,5,1000,9392,0.99931,1.30302,949,1.01520,1.25732
+167,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 0.1; momentum 0.9; 30 steps,brier,200,5,1000,9378,1.00824,1.28121,946,1.00217,1.23994
+168,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; gradient descent step 0.1; momentum 0.9; 60 steps,brier,200,5,1000,9403,1.03465,1.27094,954,1.02518,1.23640
+169,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 0.15; momentum 0.9; weight decay 0.01; 30 steps,brier,200,5,1000,9398,1.02053,1.27073,947,1.01441,1.22533
+170,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; gradient descent step 0.15; momentum 0.9; weight decay 0.01; 60 steps,brier,200,5,1000,9403,1.04318,1.29648,951,1.03448,1.23791
+171,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 4; 30 steps,brier,200,5,1000,9458,1.05084,1.29524,952,1.04391,1.25490
+172,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; gradient descent step 2; 60 steps,brier,200,5,1000,9333,1.03411,1.31124,937,1.03348,1.28114
+173,simulated_network,isotropic,isotropic,isotropic,network_12x12x12,tanh; gradient descent step 0.5; 60 steps,brier,200,5,1000,9393,1.01819,1.26098,950,1.01303,1.19469
+174,simulated_network,isotropic,isotropic,isotropic,network_12x12x12,tanh; gradient descent step 1; 60 steps,brier,200,5,1000,9365,1.02698,1.26307,950,1.03508,1.21300
+175,simulated_network,isotropic,isotropic,isotropic,network_12x12x12,tanh; gradient descent step 2; 60 steps,brier,200,5,1000,9729,1.23169,1.32517,983,1.28649,1.33460
+176,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps,one_minus_p,200,5,1000,9420,1.01479,1.26655,943,1.00204,1.23383
+177,simulated_network,isotropic_regression,isotropic,isotropic,network_16,tanh; gradient descent step 0.2; 30 steps,squared,200,5,1000,9433,1.06105,1.28876,950,1.07086,1.25672
+178,simulated_network,isotropic,isotropic,isotropic,network_16,relu; gradient descent step 1; 30 steps,brier,200,5,1000,9442,1.01288,1.23131,952,1.00944,1.17389
+179,simulated_network,isotropic,isotropic,isotropic,network_16x16,relu; gradient descent step 1; 60 steps,brier,200,5,1000,9565,1.05979,1.26555,956,1.05035,1.23472
+180,simulated_network,isotropic,isotropic,isotropic,network_16,relu; gradient descent step 1; 30 steps; kink smoothed in the readout,brier,200,5,1000,9484,1.03461,1.23930,956,1.03317,1.18399
+181,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; batches of 32; 5 epochs,brier,200,5,1000,9405,1.03182,1.30355,945,1.02898,1.26687
+182,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; gradient descent step 1; batches of 32; 5 epochs,brier,200,5,1000,9447,1.05054,1.31159,947,1.01141,1.27780
+183,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 0.15; momentum 0.9; batches of 32; 5 epochs,brier,200,5,1000,9415,1.03954,1.28681,944,1.03463,1.23722
+184,simulated_network,isotropic,isotropic,isotropic,network_16,softplus; gradient descent step 0.5; 30 steps,brier,200,5,1000,9430,1.00083,1.24716,949,0.99617,1.20796
+185,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; weight decay 0.05; 30 steps,brier,200,5,1000,9446,1.01221,1.27082,952,1.01956,1.23820
+186,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; Adam step 0.01; 60 steps; Adam denominator smoothed by 0.1 in the readout,brier,200,5,1000,9467,1.07183,1.26136,951,1.05140,1.23606
+187,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; Adam step 0.01; 60 steps; Adam denominator smoothed by 0.25 in the readout,brier,200,5,1000,9370,1.02255,1.26586,943,1.00151,1.22799
+188,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; Adam step 0.01; 60 steps; Adam denominator smoothed by 0.25 in the readout,brier,200,5,1000,9381,1.03229,1.27394,951,1.02919,1.22733
+189,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; Adam step 0.01; 60 steps; Adam denominator smoothed by 0.5 in the readout,brier,200,5,1000,9260,0.96871,1.26687,934,0.94690,1.21883
+190,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; Adam step 0.02; batches of 32; 5 epochs; Adam denominator smoothed by 0.25 in the readout,brier,200,5,1000,9271,0.99284,1.28945,934,0.98625,1.23704
+191,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps; 0-1 loss smoothed with bandwidth factor 0.5 in the readout,zero_one,200,5,1000,9362,1.02447,1.28091,937,1.01055,1.25394
+192,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps; 0-1 loss smoothed with bandwidth factor 1 in the readout,zero_one,200,5,1000,9393,1.01571,1.25868,942,0.98826,1.22872
+193,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; gradient descent step 1; 60 steps; 0-1 loss smoothed with bandwidth factor 1 in the readout,zero_one,200,5,1000,9345,1.02676,1.29023,937,1.00504,1.23462
+194,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps; 0-1 loss smoothed with bandwidth factor 2 in the readout,zero_one,200,5,1000,9346,0.97963,1.24549,942,0.96300,1.22095
+195,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; Adam step 0.01; 60 steps; Adam denominator smoothed by 0.05 in the readout,brier,200,5,1000,9531,1.09817,1.26096,955,1.07540,1.24270
+196,simulated_network,isotropic,isotropic,isotropic,network_16x16,tanh; Adam step 0.01; 60 steps; Adam denominator smoothed by 0.1 in the readout,brier,200,5,1000,9471,1.06665,1.27634,960,1.07352,1.23401
+197,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; Adam step 0.02; batches of 32; 5 epochs; Adam denominator smoothed by 0.1 in the readout,brier,200,5,1000,9324,1.01155,1.28735,938,1.00792,1.23267
+198,simulated_network,isotropic_three_classes,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps; 0-1 loss smoothed with bandwidth factor 1 in the readout,zero_one,200,5,1000,9543,1.09312,1.28459,961,1.04804,1.23477
+199,simulated_network,isotropic_three_classes,isotropic,isotropic,network_16x16,tanh; gradient descent step 1; 60 steps; 0-1 loss smoothed with bandwidth factor 1 in the readout,zero_one,200,5,1000,9492,1.10526,1.33234,956,1.07499,1.28203
+200,simulated_network,autoregressive,autoregressive,autoregressive,network_16,tanh; gradient descent step 1; 30 steps; 0-1 loss smoothed with bandwidth factor 1 in the readout,zero_one,200,5,1000,9341,1.00171,1.26599,937,0.97282,1.21867
+201,simulated_network,isotropic,isotropic,isotropic,network_16,tanh; gradient descent step 1; 30 steps; 0-1 loss smoothed with bandwidth factor 1 in the readout,zero_one,800,5,1000,9488,1.02989,1.23331,949,0.99197,1.18391
+202,fine_tuning,sst2,sst2,sst2,bert_small,Adam step 1e-4,brier,200,5,400,3851,1.00994,1.17844,386,0.99812,1.15256
+203,fine_tuning,sst2,sst2,sst2,bert_small,Adam step 2e-5,brier,200,5,400,3806,0.96747,1.17361,382,0.96503,1.15741
+204,fine_tuning,ag_news,ag_news,ag_news,bert_small,Adam step 5e-5,brier,200,5,400,3751,0.99389,1.28518,375,0.98577,1.27793
+205,fine_tuning,sst2,sst2,sst2,bert_small,Adam step 1e-4,brier,500,5,400,3836,1.03635,1.17471,385,1.01852,1.15035
+206,fine_tuning,sst2,sst2,sst2,bert_small,Adam step 1e-4; last layers only,brier,200,5,400,3810,0.97407,1.17012,383,0.97538,1.14470

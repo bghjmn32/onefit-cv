@@ -1,0 +1,5 @@
+main theorems: 106 of 106 depend on the three standard axioms only
+whole library: modules 1436, constants 36469, theorems 28926, axioms declared here 0
+leanchecker: 1439 of 1439 modules accepted
+nanoda: 16239 theorems and everything they use: Checked 114228 declarations with no errors
+all checks passed

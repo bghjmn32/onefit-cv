@@ -1,0 +1,18 @@
+name: A learner, score or format is missing
+description: Something you use with cross-validation that this package does not take
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to evaluate?
+      description: The learner, the score, the way the folds are made, or the file you have.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What do you do now?
+      description: The code or the table you use today, with the error bar you report.
+    validations:
+      required: false

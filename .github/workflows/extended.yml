@@ -1,0 +1,99 @@
+name: extended
+
+# Started by hand: "Run workflow" on the page of this workflow, or `gh workflow run extended.yml`.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+
+jobs:
+  install:  # what a new user does: an empty environment, no extras, no source checkout on the path
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.10", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install .
+      - run: cvtrace selfcheck
+        working-directory: ${{ runner.temp }}
+      - run: python -m cvtrace --help
+        working-directory: ${{ runner.temp }}
+
+  tests:  # the systems that `ci` does not use, without optional packages and the slowest checks
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -e ".[test]" pytest-xdist
+      - run: python -m pytest -ra -n auto --dist worksteal -m "not slow"
+
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e ".[dev]"
+      - name: examples
+        run: |
+          for f in examples/*.py; do
+            case "$f" in
+              */make_notebooks.py) python "$f" --check ;;
+              */readme_figure.py) python "$f" --runs 40 ;;
+              */reread_openml.py) python "$f" --help ;;
+              *) python "$f" ;;
+            esac
+          done
+      - name: tutorials, with their own checks
+        run: for f in tutorials/*.py; do python "$f" --test; done
+      - name: code of the README and of docs/ONE_MODEL.md
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+
+          for name in "README.md", "docs/ONE_MODEL.md":
+              page, scope = Path(name).read_text("utf-8"), {}
+              for block in re.findall(r"```py(?:thon)?\n(.*?)```", page, re.S):
+                  exec(compile(block, name, "exec"), scope)
+          PY
+      - name: reproduction scripts, small size
+        run: |
+          for name in fig1_ordinary_pair fig2_one_number_curve tab2_matched_cost \
+                      tab3_against_chance added_feature suite_96cells_and_probes \
+                      finetune_two_folds memorizing_networks figA_disagreement \
+                      figA_cost figA_echo leave_one_group_out repeated_rounds interface_coverage \
+                      torch_coverage torch_cost five_intervals two_learners; do
+            python -m "reproduce.$name" --smoke
+          done
+          python -m reproduce.nested_ols_uniform_certificate --rebuild-tables --integer-verify
+          for name in adaptive_vs_preset figA_two_worlds lower_bound_certificate paired_decisions \
+                      f4_onesided_direction nested_cv_comparison paper_figures \
+                      xu2026_same_data_comparison; do
+            python -m "reproduce.$name"
+          done
+          python -m reproduce.paired_power --preset smoke --scenario null gaussian

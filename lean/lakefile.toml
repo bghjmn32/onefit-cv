@@ -1,0 +1,137 @@
+# Twenty-five libraries that depend only on Mathlib and on two files in `vendor/`. One of these is not part of
+# the repository: run `bash scripts/fetch_vendor_deps.sh` before `lake build`.
+name = "CVErrorBars"
+version = "1.0.0"
+description = "What the loss table of K-fold cross-validation does and does not say about its error bar"
+defaultTargets = ["WorstCase", "LengthBound", "DoubleDifference", "Reciprocity", "Secret", "NoSignal", "Freeze", "OneFit", "BlindFit", "EchoFit", "OpenInterp", "OpenPrice", "Ladder", "BB", "BW", "Bridges", "CVNet", "FiniteCV", "CVBasics", "NetPrice", "PolyPrice", "PriceLean", "PubRecord", "Stein", "ZO", "Everything", "Headline"]
+# Except for `Bridges`, the files here are ordinary Lean files, not `module` files, and they
+# import Mathlib.
+# Without the next line Lake prints one warning per file and copies it along every import
+# path, so its own logs grow without bound (hundreds of megabytes for one file).
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "BB"
+globs = ["BB.+"]
+
+[[lean_lib]]
+name = "BW"
+globs = ["BW.+"]
+
+[[lean_lib]]
+name = "Bridges"
+globs = ["Bridges.*"]
+
+[[lean_lib]]
+name = "CVNet"
+globs = ["CVNet.+"]
+
+[[lean_lib]]
+name = "FiniteCV"
+globs = ["FiniteCV.+"]
+
+[[lean_lib]]
+name = "CVBasics"
+globs = ["CVBasics.+"]
+
+[[lean_lib]]
+name = "NetPrice"
+globs = ["NetPrice.+"]
+
+[[lean_lib]]
+name = "PolyPrice"
+globs = ["PolyPrice.+"]
+
+[[lean_lib]]
+name = "PriceLean"
+globs = ["PriceLean.+"]
+
+[[lean_lib]]
+name = "PubRecord"
+globs = ["PubRecord.+"]
+
+[[lean_lib]]
+name = "Stein"
+globs = ["Stein.+"]
+
+[[lean_lib]]
+name = "ZO"
+globs = ["ZO.+"]
+
+[[lean_lib]]
+name = "Ladder"
+globs = ["Ladder.+"]
+
+[[lean_lib]]
+name = "OpenPrice"
+globs = ["OpenPrice.+"]
+
+[[lean_lib]]
+name = "OpenInterp"
+globs = ["OpenInterp.+"]
+
+[[lean_lib]]
+name = "EchoFit"
+globs = ["EchoFit.+"]
+
+[[lean_lib]]
+name = "BlindFit"
+globs = ["BlindFit.+"]
+
+[[lean_lib]]
+name = "OneFit"
+globs = ["OneFit.+"]
+
+[[lean_lib]]
+name = "Freeze"
+globs = ["Freeze.+"]
+
+[[lean_lib]]
+name = "NoSignal"
+globs = ["NoSignal.+"]
+
+[[lean_lib]]
+name = "Secret"
+globs = ["Secret.+"]
+
+[[lean_lib]]
+name = "Reciprocity"
+globs = ["Reciprocity.+"]
+
+[[lean_lib]]
+name = "DoubleDifference"
+globs = ["DoubleDifference.+"]
+
+[[lean_lib]]
+name = "LengthBound"
+globs = ["LengthBound.+"]
+
+[[lean_lib]]
+name = "WorstCase"
+globs = ["WorstCase.+"]
+
+[[lean_lib]]
+name = "SLT"
+srcDir = "vendor"
+globs = ["SLT.+"]
+# These two files are kept as they were published; the linters stay silent about their style.
+leanOptions = { linter.deprecated = false, weak.linter.style.haveILetI = false }
+
+[[lean_lib]]
+name = "ProbabilityApproximation"
+srcDir = "vendor"
+globs = ["ProbabilityApproximation.+"]
+
+[[lean_lib]]
+name = "Headline"
+
+[[lean_lib]]
+name = "Everything"
